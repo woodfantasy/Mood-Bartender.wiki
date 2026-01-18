@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://via.placeholder.com/150/000000/FFFFFF?text=Mood+Bartender+Logo" width="120" alt="Mood Bartender Logo">
+<img src="https://github.com/woodfantasy/Mood-Bartender/blob/main/AppIcon1024x1024.png?text=Mood+Bartender+Logo" width="120" alt="Mood Bartender Logo">
 
 # Mood Bartender
 
