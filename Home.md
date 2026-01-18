@@ -7,7 +7,7 @@
 ### Don’t just drink—feel.
 *Mood Bartender pairs your state of mind with the perfect cocktail.*
 
-<a href="您的APP_STORE_链接">
+<a href="https://apps.apple.com/app/id6757968626">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" width="160" alt="Download on the App Store">
 </a>
 
